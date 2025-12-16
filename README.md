@@ -22,7 +22,7 @@ The dataset is structured with the following table relationships to enable seaml
 - **Orders Table** is linked to **Location Table** via `Region/State`.
 
 #### **Screenshot:**
-![image alt](https://github.com/soumil-saurya/Sales-Customer-Dashboards---Tableau-Project/blob/main/Table%20Relationship.png?raw=true)
+![image alt](https://github.com/htanvirhub/Sales-Customer-Dashboards---Tableau-Project/blob/main/Table%20Relationship.png?raw=true)
 
 ## Dashboards Overview
 
@@ -40,7 +40,7 @@ The Sales Dashboard provides an overview of sales metrics and trends to analyze 
 - **Weekly Trends for Sales & Profit:** Weekly sales and profit trends for the current year, showing average weekly values and highlighting weeks above and below the average.
 
 #### **Screenshot:**
-![Sales Dashboard](https://github.com/soumil-saurya/Sales-Customer-Dashboards---Tableau-Project/blob/main/SALES%20DASHBOARD.png?raw=true)
+![Sales Dashboard](https://github.com/htanvirhub/Sales-Customer-Dashboards---Tableau-Project/blob/main/SALES%20DASHBOARD.png?raw=true)
 
 ### 2. Customer Dashboard
 
@@ -56,7 +56,7 @@ The Customer Dashboard provides an overview of customer data, trends, and behavi
 - **Top 10 Customers by Profit:** Ranks the top 10 customers generating the highest profits, including order count, current sales and profit, and last order date.
 
 #### **Screenshot:**
-![Customer Dashboard](https://github.com/soumil-saurya/Sales-Customer-Dashboards---Tableau-Project/blob/main/CUSTOMER%20DASHBOARD.png?raw=true)
+![Customer Dashboard](https://github.com/htanvirhub/Sales-Customer-Dashboards---Tableau-Project/blob/main/CUSTOMER%20DASHBOARD.png?raw=true)
 
 ## Design & Interactivity Features
 
@@ -81,7 +81,7 @@ The Customer Dashboard provides an overview of customer data, trends, and behavi
 - Integrating with live data sources for real-time insights.
 
 **Tools Used:** Tableau  
-**Dataset:** [Sales Dataset](https://github.com/soumil-saurya/Sales-Customer-Dashboards---Tableau-Project/raw/refs/heads/main/TableauProject-Dataset.zip) 
+**Dataset:** [Sales Dataset](https://github.com/htanvirhub/Sales-Customer-Dashboards---Tableau-Project/raw/refs/heads/main/TableauProject-Dataset.zip) 
 
 
 
